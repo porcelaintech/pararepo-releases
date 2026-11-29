@@ -10,10 +10,10 @@ Pararepo 帮助编程 Agent 在独立的 Git 工作树中完成需求。你可�
 
 Choose one installer for your Apple Silicon Mac. 在使用 Apple 芯片的 Mac 上，按需要下载其中一个版本。
 
-| Edition · 语言 | Installer · 安装包 | SHA-256 |
-| --- | --- | --- |
-| English | [Download the English DMG](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.0/Pararepo-0.2.0-macOS-arm64-en.dmg) | [English checksum](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.0/Pararepo-0.2.0-macOS-arm64-en.dmg.sha256) |
-| 简体中文 | [下载中文版 DMG](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.0/Pararepo-0.2.0-macOS-arm64-zh.dmg) | [中文版校验文件](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.0/Pararepo-0.2.0-macOS-arm64-zh.dmg.sha256) |
+| Edition · 语言 | Installer · 安装包 |
+| --- | --- |
+| English | [Download the English DMG](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.0/Pararepo-0.2.0-macOS-arm64-en.dmg) |
+| 简体中文 | [下载中文版 DMG](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.0/Pararepo-0.2.0-macOS-arm64-zh.dmg) |
 
 [Release notes and system requirements · 发行说明和系统要求](https://github.com/porcelaintech/pararepo-releases/releases/latest)
 
