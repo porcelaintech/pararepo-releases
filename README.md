@@ -12,8 +12,8 @@ Choose one installer for your Apple Silicon Mac. 在使用 Apple 芯片的 Mac �
 
 | Edition · 语言 | Installer · 安装包 |
 | --- | --- |
-| English | [Download the English DMG](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.1/Pararepo-0.2.1-macOS-arm64-en.dmg) |
-| 简体中文 | [下载中文版 DMG](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.1/Pararepo-0.2.1-macOS-arm64-zh.dmg) |
+| English | [Download the English DMG](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.2/Pararepo-0.2.2-macOS-arm64-en.dmg) |
+| 简体中文 | [下载中文版 DMG](https://github.com/porcelaintech/pararepo-releases/releases/download/v0.2.2/Pararepo-0.2.2-macOS-arm64-zh.dmg) |
 
 [Release notes and system requirements · 发行说明和系统要求](https://github.com/porcelaintech/pararepo-releases/releases/latest)
 
